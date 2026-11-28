@@ -25,7 +25,28 @@ Density - Population density.
 Region - A more specific version of Area.\
 ClaimAmount - Value of a claim.
 
-
 ## MODELLING
+
+The idea used to calculate the expected cost of insurance is obtained via
+$$\mathbb{E}[\text{insurance cost}] = \mathbb{E}[\text{number of claims filed in a year}] \times \mathbb{E}[\text{value of a claim} \rvert \text{given a claim is filed}].$$
+The first term on the right can be calculated using the data in the frequency data frame, whereas the second term can be calculated using the data in the severity data frame.
+
+
+### DATA PREPARATION
+
+For the sake of dealing with outliers, the top 1% of claim values were neglected. Since the 1% made up roughly 38% of the total costs, every other claim had its value multiplied by a factor of 1/(1-0.38).
+
+Training the models involved splitting the data into a training portion (80%) and a testing portion (20%). Each IDpol was either in the training splits of both the frequency and severity data, or in the testing split for both.
+
+
+### GENERALIZED LINEAR MODELS
+
+#### FREQUENCY DATA
+#### SEVERITY DATA
+
+### XGBOOSTED TREE MODELS
+
+#### FREQUENCY DATA
+#### SEVERITY DATA
 
 ## MONTE CARLO SIMULATIONS
