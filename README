@@ -8,6 +8,8 @@ The data can be obtained in Python via
 fetch_openml(data_id=41214, as_frame=True).frame
 fetch_openml(data_id=41215, as_frame=True).frame
 
+$$x=y^2$$
+
 where the first line contains data concerning the number of claims filed, and the second line provides the data on the value of the claims.
 
 \section{MODELLING}
