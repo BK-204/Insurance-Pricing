@@ -85,6 +85,9 @@ The next step is to determine the cost of each filed claim. This is done by firs
 The outlined process is repeated one thousand times.
 
 ### RESULTS
-The results presented here are obtained via the XGBoosted tree model outlined above. However, the generalized linear model could just as easily be used.
+The results presented here are obtained via the XGBoosted tree model outlined above. However, the generalized linear model could just as easily be used. 
 
+The following figure illustrates the counts of the average price of each policy.
+
+![Figure 1: Histogram of the average prices](average_price_xgb.pdf)
 
